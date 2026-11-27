@@ -1,9 +1,0 @@
-{
-  "name": "frontline-relay",
-  "version": "1.0.0",
-  "description": "Tiny WebSocket relay for the Frontline Through History multiplayer",
-  "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "ws": "^8.18.0" },
-  "engines": { "node": ">=18" }
-}
